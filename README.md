@@ -1,50 +1,26 @@
-# Google Drive
+# Google Drive Backend (Drive-BE)
 
-A comprehensive and user-friendly Google Drive integration project that provides seamless access to cloud storage with powerful file management capabilities.
+A Spring Boot-based backend service for managing Google Drive-like file storage functionality.
 
-## Features
+## Project Overview
 
-- 📁 **File Management**: Upload, download, and organize your files effortlessly
-- 🔐 **Secure Authentication**: OAuth 2.0 based authentication for safe access
-- 🔍 **Search Functionality**: Find files quickly with advanced search capabilities
-- 📤 **Batch Operations**: Handle multiple files at once with ease
-- 🎯 **File Organization**: Create folders and organize files hierarchically
-- 🔄 **Sync Support**: Keep your local and cloud files in sync
-- 📊 **Storage Analytics**: Track your storage usage and quota
-- ⚡ **High Performance**: Optimized for fast and reliable operations
+Drive-BE is a demonstration project built with **Spring Boot** that provides REST API endpoints for file management and storage operations. The project is designed to handle core operations similar to Google Drive, including file uploads, storage management, and file operations.
 
-## Installation
+## Tech Stack
 
-```bash
-git clone https://github.com/harikrishna278/Google-Drive.git
-cd Google-Drive
-npm install
-```
+- **Language**: Java 21
+- **Framework**: Spring Boot 3.5.10
+- **Database**: MySQL 8.0.33
+- **Build Tool**: Maven
+- **ORM**: JPA (Java Persistence API)
+- **Utilities**: Lombok
 
-## Configuration
+### Key Dependencies
 
-1. Create a Google Cloud project and enable the Drive API
-2. Download the credentials JSON file
-3. Create a `.env` file and add:
-```
-GOOGLE_CLIENT_ID=your_client_id
-GOOGLE_CLIENT_SECRET=your_client_secret
-```
+- `spring-boot-starter-data-jpa` - Database access and ORM support
+- `spring-boot-starter-web` - Web and REST API support
+- `mysql-connector-java` (v8.0.33) - MySQL database driver
+- `lombok` - Boilerplate code reduction (getters, setters, constructors)
+- `spring-boot-starter-test` - Testing framework
 
-## Usage
-
-```bash
-npm start
-```
-
-## Contributing
-
-Contributions are welcome! Please fork the repository and submit a pull request.
-
-## License
-
-This project is licensed under the MIT License - see LICENSE file for details.
-
-## Support
-
-For issues and feature requests, please open an issue on GitHub.
+## Project Structure
